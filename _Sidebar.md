@@ -1,5 +1,5 @@
 
-[Design Patterns](https://github.com/addzeta/Design-Patterns/wiki/Design-Patterns)
+## [Design Patterns](https://github.com/addzeta/Design-Patterns/wiki/Design-Patterns)
 
 ### Creational
 
