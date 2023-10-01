@@ -11,4 +11,4 @@ Is a behavioral design pattern that allows an object to alter its behavior when 
 
 ![State](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/State_Design_Pattern_UML_Class_Diagram.svg/940px-State_Design_Pattern_UML_Class_Diagram.svg.png)
 
-
+[Credits..](https://www.bytehide.com/blog/csharp-design-patterns-interview-questions)
