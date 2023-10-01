@@ -3,3 +3,5 @@ The Adapter Design Pattern is a structural design pattern that allows objects wi
 The Adapter Pattern typically involves three key components: the target interface (the one the client expects), the adaptee (the incompatible interface), and the adapter itself, which implements the target interface and delegates calls to the adaptee.
 
 In essence, the Adapter Pattern enables seamless communication between disparate components, promoting code reusability, flexibility, and maintainability by facilitating the integration of otherwise incompatible systems or classes without altering their core functionality.
+
+![adapter](https://miro.medium.com/v2/resize:fit:648/1*zMhZbh8WoHb4ugFvivw7dQ.png)
