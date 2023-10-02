@@ -12,7 +12,6 @@ These **23 design patterns** can be categorized into three main groups:
 
 These patterns offer tried-and-tested solutions to recurring design problems, promoting code reusability and maintainability. By utilizing design patterns, software engineers can create more robust, maintainable, and scalable software systems. Design patterns not only enhance the quality of the code but also facilitate effective communication among team members, as they provide a common vocabulary and understanding of design principles. As a result, design patterns are a vital resource for any software developer striving to create efficient and maintainable software solutions.
 
-Why am I creating this WIKI page, well when I do start building Application / Software I dont want to lose this knowledge.
 
 
 ***
