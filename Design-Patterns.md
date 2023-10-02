@@ -2,7 +2,7 @@ Are a fundamental concept in software engineering and design. They offer a stand
 
 One of the most influential sources of design patterns is the "Gang of Four" (GoF), which refers to four software engineers who co-authored the book "[Design Patterns Elements Reusable Object Oriented](https://www.amazon.com.au/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)." This book, published in 1994, has become an influential in the field of software design. It introduced and detailed 23 design patterns, each addressing different aspects of software design.
 
-These 23 design patterns can be categorized into three main groups:
+These **23 design patterns** can be categorized into three main groups:
 
 [Creational Patterns](https://github.com/addzeta/Design-Patterns/wiki/Creational): Creational patterns focus on the process of object creation. They provide solutions for class instantiation by abstracting the process and making it more flexible. Examples of creational patterns include Singleton, Factory Method, and Abstract Factory.
 
